@@ -1,0 +1,25 @@
+# Build
+bin/
+obj/
+build/
+
+# IDE
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# Compiled
+*.o
+*.obj
+*.exe
+*.app/
+
+# OS
+.DS_Store
+Thumbs.db
